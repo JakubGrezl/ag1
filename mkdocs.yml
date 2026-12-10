@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=https://squidfunk.github.io/mkdocs-material/schema.json
 site_name: BI-AG1
-site_url: https://skripta.ag1.monster
-repo_name: truepeak78/ag1
-repo_url: https://github.com/truepeak78/ag1
+site_url: https://ag1.jakubgrezl.cz
+repo_name: JakubGrezl/ag1
+repo_url: https://github.com/JakubGrezl/ag1
 theme:
     name: material
     features:
